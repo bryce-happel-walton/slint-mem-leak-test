@@ -1,0 +1,12 @@
+[package]
+    name    = "slint-mem-leak-test"
+    version = "0.1.0"
+    edition = "2024"
+    build   = "build.rs"
+
+[dependencies]
+    slint   = { git = "https://github.com/slint-ui/slint.git", default-features = false, features = ["compat-1-2", "std", "renderer-skia-opengl", "backend-winit-wayland"], rev = "075c6fc67e0586cfbeba3a301d073c69169f0559" }
+    sysinfo = "*"
+
+[build-dependencies]
+    slint-build = { git = "https://github.com/slint-ui/slint.git", rev = "075c6fc67e0586cfbeba3a301d073c69169f0559" }

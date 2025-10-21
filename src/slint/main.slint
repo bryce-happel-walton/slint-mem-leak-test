@@ -1,0 +1,20 @@
+export global Data {
+    in property <int> process_mem;
+    in property <bool> changing_value;
+}
+
+export component MainWindow inherits Window {
+    VerticalLayout {
+        padding: 20px;
+        spacing: 20px;
+        Text {
+            text: "Proc mem max: " + Data.process_mem;
+            color: green;
+        }
+
+        Text {
+            text: Data.changing_value ? "1" : "0";
+            color: green;
+        }
+    }
+}
